@@ -1,0 +1,69 @@
+LIBRARY 
+
+EXPORTS
+
+WTAPI_SRIO_DeviceEnum    					@1
+WTAPI_SRIO_OpenChannel    				    @2
+WTAPI_SRIO_CloseChannel    				    @3
+WTAPI_SRIO_ResetChannel    				    @4
+WTAPI_SRIO_SetLocalID    				    @5
+WTAPI_SRIO_GetLocalID    				    @6
+WTAPI_SRIO_GetPortStatus    				@7
+WTAPI_SRIO_SetRate    				        @8
+WTAPI_SRIO_GetRate    			            @9
+WTAPI_SRIO_GetVersion    			        @10
+WTAPI_SRIO_BuildInTest    				    @11
+WTAPI_SRIO_FirmwareUpdate    			    @12
+WTAPI_SRIO_SetOption         				@13
+WTAPI_SRIO_GetOption         				@14
+
+WTAPI_SRIO_Test								@16
+
+WTAPI_SRIO_SetSoftEn						@17
+WTAPI_SRIO_SetRspEn							@18
+WTAPI_SRIO_SetRxEn							@19
+
+WTAPI_SRIO_MonConditionSet    				@20
+WTAPI_SRIO_MonConditionClear    			@21
+WTAPI_SRIO_MonConditionLogic    			@22
+WTAPI_SRIO_MonSetTrig    				    @23
+WTAPI_SRIO_MonStart    				        @25
+WTAPI_SRIO_MonStop    				        @26
+
+WTAPI_SRIO_SetMonCallback					@40
+WTAPI_SRIO_SetTargetCallback    			@41
+WTAPI_SRIO_TargetMmapRead    			    @42
+WTAPI_SRIO_TargetMmapWrite    		        @43
+
+WTAPI_SRIO_Nread    				        @44
+WTAPI_SRIO_Nwrite    				        @45
+WTAPI_SRIO_Doorbell    			            @62
+WTAPI_SRIO_Message                          @71
+WTAPI_SRIO_Swrite    	                    @80
+WTAPI_SRIO_DataStream    			        @91
+
+WTAPI_SRIO_RegWrite    	                    @101
+WTAPI_SRIO_RegRead    		                @102
+WTAPI_SRIO_MaintWrite    			        @103	 
+WTAPI_SRIO_MaintRead    			        @104
+WTAPI_SRIO_MaintReset    			        @105
+
+
+WTAPI_SRIO_SpectStart    			        @110
+WTAPI_SRIO_SpectStop    			        @111
+WTAPI_SRIO_SpectReadBlock    			    @112
+WTAPI_SRIO_SpectMode         			    @113
+WTAPI_SRIO_SpectFilterLogic         		@114
+WTAPI_SRIO_SpectFilterConditionSet         	@115
+WTAPI_SRIO_SpectFilterConditionClear        @116
+WTAPI_SRIO_SpectTrigConditionSet         	@117
+WTAPI_SRIO_SpectTrigConditionClear         	@118
+WTAPI_SRIO_SpectTrigDeep         	    	@119
+WTAPI_SRIO_SpectConditionSet				@120
+WTAPI_SRIO_SpectConditionClear				@121
+WTAPI_TIME_MODE_Set							@132
+WTAPI_SRIO_GetWorkVCC						@133
+WTAPI_SRIO_GetWorkTemp						@134
+WTAPI_SRIO_SetBwTest						@140
+WTAPI_SRIO_TxDelayTest						@141
+WTAPI_SRIO_RXDelayTest						@142
